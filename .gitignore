@@ -1,0 +1,15 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+railway_ticket_system
+
+# Editor / OS files
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Generated report artifacts (kept locally)
+report_build/
+*.pdf
