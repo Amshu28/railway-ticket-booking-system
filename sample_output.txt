@@ -1,0 +1,276 @@
+﻿====================================================
+   RAILWAY RESERVATION & WAITING LIST SYSTEM
+   Train Capacity: 12 Seats | Waitlist Limit: 50
+====================================================
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [CONFIRMED] PNR: 260001 | Seat: 1 (Lower Berth) | Passenger: Kiran Shetty
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [CONFIRMED] PNR: 260002 | Seat: 2 (Middle Berth) | Passenger: Meghana Kulkarni
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [CONFIRMED] PNR: 260003 | Seat: 3 (Upper Berth) | Passenger: Rohan Deshmukh
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [CONFIRMED] PNR: 260004 | Seat: 4 (Lower Berth) | Passenger: Sneha Nair
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [CONFIRMED] PNR: 260005 | Seat: 5 (Middle Berth) | Passenger: Aditya Verma
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [CONFIRMED] PNR: 260006 | Seat: 6 (Upper Berth) | Passenger: Divya Hegde
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [CONFIRMED] PNR: 260007 | Seat: 7 (Lower Berth) | Passenger: Nikhil Rao
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [CONFIRMED] PNR: 260008 | Seat: 8 (Middle Berth) | Passenger: Priya Menon
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [CONFIRMED] PNR: 260009 | Seat: 9 (Upper Berth) | Passenger: Varun Joshi
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [CONFIRMED] PNR: 260010 | Seat: 10 (Lower Berth) | Passenger: Kavya Bhat
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [CONFIRMED] PNR: 260011 | Seat: 11 (Middle Berth) | Passenger: Arjun Gowda
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [CONFIRMED] PNR: 260012 | Seat: 12 (Upper Berth) | Passenger: Neha Patil
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999):   Rejected: Passenger ID 501 is already registered.
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [WAITLISTED] All 12 seats occupied.
+  PNR: 260013 | Waiting-List Position: WL-1
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [WAITLISTED] All 12 seats occupied.
+  PNR: 260014 | Waiting-List Position: WL-2
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- BOOK TICKET ---
+Enter Passenger ID (1-99999): Enter full name       : Enter age (1-120)     : Enter source station  : Enter destination     : 
+  [WAITLISTED] All 12 seats occupied.
+  PNR: 260015 | Waiting-List Position: WL-3
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- SEARCH BY PASSENGER ID OR PNR ---
+Enter Passenger ID or PNR:   [WAITLISTED] Position: WL-2 | PNR: 260014 | ID: 514 | Ankita Das (20 yrs) | Bengaluru -> Hyderabad
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- CANCEL WAITING-LIST ENTRY ---
+Enter Passenger ID to remove from waitlist:   Removed Ankita Das (ID: 514, PNR: 260014) from waiting list. Current WL size: 2
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+--- CANCEL CONFIRMED TICKET ---
+Enter Passenger ID to cancel:   Cancelled confirmed booking PNR 260001 (Seat 1 - Lower Berth).
+  [AUTO-PROMOTED] Siddharth Jain (ID: 513, PNR: 260013) -> Seat 1 (Lower Berth)
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6):   Invalid number. Enter an integer between 1 and 6.
+Select option (1-6): 
+================ RESERVATION STATUS ================
+
+--- CONFIRMED PASSENGERS ---
+  Seat  1 (Lower ) | PNR: 260013 | ID: 513 | Siddharth Jain (23) | Bengaluru -> Chennai
+  Seat  2 (Middle) | PNR: 260002 | ID: 502 | Meghana Kulkarni (22) | Bengaluru -> Mysuru
+  Seat  3 (Upper ) | PNR: 260003 | ID: 503 | Rohan Deshmukh (23) | Bengaluru -> Hubballi
+  Seat  4 (Lower ) | PNR: 260004 | ID: 504 | Sneha Nair (20) | Bengaluru -> Udupi
+  Seat  5 (Middle) | PNR: 260005 | ID: 505 | Aditya Verma (24) | Bengaluru -> Belagavi
+  Seat  6 (Upper ) | PNR: 260006 | ID: 506 | Divya Hegde (21) | Bengaluru -> Karwar
+  Seat  7 (Lower ) | PNR: 260007 | ID: 507 | Nikhil Rao (22) | Bengaluru -> Dharwad
+  Seat  8 (Middle) | PNR: 260008 | ID: 508 | Priya Menon (23) | Bengaluru -> Shivamogga
+  Seat  9 (Upper ) | PNR: 260009 | ID: 509 | Varun Joshi (25) | Bengaluru -> Hassan
+  Seat 10 (Lower ) | PNR: 260010 | ID: 510 | Kavya Bhat (21) | Bengaluru -> Tumakuru
+  Seat 11 (Middle) | PNR: 260011 | ID: 511 | Arjun Gowda (24) | Bengaluru -> Ballari
+  Seat 12 (Upper ) | PNR: 260012 | ID: 512 | Neha Patil (22) | Bengaluru -> Kalaburagi
+
+--- VACANT SEATS ---
+  None (coach full)
+  Occupancy: 12/12 seats (100.0%) | Vacant: 0
+
+--- WAITING LIST (FIFO) ---
+  WL-1 | PNR: 260015 | ID: 515 | Rakesh Kumar (26) | Bengaluru -> Pune
+====================================================
+
+Menu:
+  1. Book ticket
+  2. Cancel confirmed ticket
+  3. Cancel waiting-list entry
+  4. Search booking (ID / PNR)
+  5. View reservation status
+  6. Exit
+Select option (1-6): 
+Releasing waiting-list memory and exiting...
+Thank you for using the Railway Reservation System.
