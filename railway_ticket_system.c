@@ -1,16 +1,3 @@
-/*
- * Railway Reservation and Waiting List System
- * Course : Ability Enhancement Course - Project Management using Git (25BCSL307A)
- * Author : Amshu J Naik (USN: 1AM25AI015)
- * Dept.  : Artificial Intelligence & Machine Learning, AMC Engineering College
- *
- * Implements a single-train reservation model combining:
- *   - Fixed array of CoachSeat structures (TOTAL_COACH_SEATS = 12)
- *   - Encapsulated FIFO WaitQueue using a singly linked list (MAX_WAITLIST = 50)
- *   - Safe line-based input validation, PNR/ID search, berth mapping,
- *     confirmed cancellation with automatic FIFO promotion, and waitlist removal.
- */
-
 #include <ctype.h>
 #include <errno.h>
 #include <limits.h>
